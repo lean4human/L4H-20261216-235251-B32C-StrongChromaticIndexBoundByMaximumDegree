@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235251-B32C-StrongChromaticIndexBoundByMaximumDegree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0cbd836df0caa729be8fce1b40d66f0f74d8e979b6abb63a07392c4b3965bb1d",
+      "source": {
+        "revision": "ff5a67f31e3071da94bec1e43029b399e4aecfd1",
+        "path": "README.md",
+        "sha256": "e48b3ff81c3de33c11e2b385591a5a2442780f115e3d8388a4bd1f7aaddad66a",
+        "authors": [
+          "Paul Erdős",
+          "Jaroslav Nešetřil"
+        ],
+        "locator": "Erdős (1988), page 81, the Vizing type conjecture paragraph. Faudree, Gyárfás, Schelp and Tuza (1989), page 83, Section 1, item 2 and the next paragraph. Erdős Problems, problem 149, main statement.",
+        "prior_credit": "Paul Erdős and Jaroslav Nešetřil proposed the conjecture. Erdős recorded it in 1988. Faudree, Gyárfás, Schelp and Tuza described the 1985 Prague seminar and restated the bound in terms of induced matchings.\n猜想由 Paul Erdős 和 Jaroslav Nešetřil 提出。Erdős 在 1988 年记录了该猜想。Faudree、Gyárfás、Schelp 和 Tuza 记述了 1985 年布拉格研讨会，并用诱导匹配重述该上界。"
+      },
+      "reading": {
+        "en": {
+          "statement": "A strong edge coloring of $G$ is an assignment of colors to its edges such that every color class is an induced matching. In particular, any two distinct edges of the same color have disjoint endpoints, and no edge of the graph joins an endpoint of one to an endpoint of the other. Write $\\chi'_s(G)$ for the minimum number of colors in a strong edge coloring.\n\nIs it true that every such graph satisfies the following bound?\n\n$$\\chi'_s(G) \\le \\frac{5}{4}\\Delta(G)^2$$\n\nEquivalently, does the square $L(G)^2$ of the line graph have chromatic number at most five quarters of the square of the maximum degree of $G$? The vertices of $L(G)$ are the edges of $G$, with adjacency for edges sharing an endpoint. In $L(G)^2$, distinct vertices are adjacent when their distance in $L(G)$ is one or two. The strong edge color classes are exactly the independent color classes of $L(G)^2$.",
+          "title": "Erdős–Nešetřil Conjecture on the Strong Chromatic Index",
+          "value": "The formal statement specifies the bound for all finite simple graphs. A proof verifies the proposed maximum-degree bound, while a finite graph whose strong chromatic index exceeds it refutes the claim."
+        },
+        "zh": {
+          "statement": "$G$ 的强边着色是给每条边赋色，使每个颜色类都构成一个诱导匹配。也就是说，同色的任意两条不同边没有公共端点，图中也没有边连接这两条边各自的端点。记 $\\chi'_s(G)$ 为强边着色所需的最少颜色数，称为强边色数。\n\n下面的上界是否对每个这样的图都成立？\n\n$$\\chi'_s(G) \\le \\frac{5}{4}\\Delta(G)^2$$\n\n等价地，线图的平方 $L(G)^2$ 的色数是否至多为 $G$ 的最大度平方的四分之五？$L(G)$ 的顶点是 $G$ 的边，共用端点的边在线图中相邻。在 $L(G)^2$ 中，两个不同顶点相邻当且仅当它们在 $L(G)$ 中的距离为一或二。强边着色的颜色类恰是 $L(G)^2$ 的独立颜色类。",
+          "title": "Erdős–Nešetřil 强边色数猜想",
+          "value": "形式化命题给出了适用于所有有限简单图的强边色数上界。证明可以确认该最大度上界，而强边色数超过上界的有限图可以否证猜想。"
+        }
+      }
+    }
+  }
 }
